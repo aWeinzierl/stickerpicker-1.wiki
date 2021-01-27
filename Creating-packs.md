@@ -11,20 +11,20 @@ To get started, install the dependencies for using the commands:
 3. Install the utility commands and their dependencies with `pip install .`
 
 ### Notes about Windows
-If `pip` doesn't work directly, try `py -3 -m pip`. Then use `py -3 -m sticker.import` and `py -3 -m sticker.pack` instead of `sticker-import` and `sticker-pack` respectively.
+If `pip` doesn't work directly, try `py -3 -m pip`. Then use `py -3 -m sticker.stickerimport` and `py -3 -m sticker.pack` instead of `sticker-stickerimport` and `sticker-pack` respectively.
 
 ## Importing packs from Telegram
-To import packs from Telegram, simply run `sticker-import <pack urls...>` with
+To import packs from Telegram, simply run `sticker-stickerimport <pack urls...>` with
 one or more t.me/addstickers/... URLs.
 
-If you want to list the URLs of all your saved packs, use `sticker-import --list`.
+If you want to list the URLs of all your saved packs, use `sticker-stickerimport --list`.
 This requires logging in with your account instead of a bot token.
 
 Notes:
 
 * On the first run, it'll prompt you to log in to Matrix and Telegram.
  * The Matrix URL and access token are stored in `config.json` by default.
- * The Telethon session data is stored in `sticker-import.session` by default.
+ * The Telethon session data is stored in `sticker-stickerimport.session` by default.
 * By default, the pack data will be written to `web/packs/`.
 * You can pass as many pack URLs as you want.
 * You can re-run the command with the same URLs to update packs.
